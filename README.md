@@ -1,20 +1,68 @@
-<h1 align="center">Hi 👋, I'm Matheus</h1>
-<h3 align="center">I'm a 17-year-old student from Brazil, currently studying Systems Development.</h3>
+# Hi, I'm Matheus Costa 👋
 
-- 🔭 I’m currently learning about software development and exploring the field of **Data Analysis**.
+🎓 **18 years old | Systems Development Technician**  
+💻 Backend & Data-oriented developer  
+📊 Focused on databases, backend systems, and data analysis  
+🚀 Actively seeking an **internship opportunity**
 
-- 🌱 I’m studying programming, databases, web development and systems analysis.
+---
 
-- 👯 I’m looking to collaborate on front-end projects and beginner data analysis tasks.
+## 🧠 Technical Skills
 
-- 🤝 I’m looking for help with JavaScript, CSS, HTML, and tools for data analysis.
+### 🔹 Backend Development
+- Node.js
+- Java (Basic)
+- JavaScript
+- TypeScript
+- RESTful APIs (fundamentals)
 
-- 📫 How to reach me **matheucostta0711@gmail.com**
+### 🔹 Data & Databases
+- SQL
+- Data Modeling
+- R
+- RStudio
+- Microsoft Excel (data organization & analysis)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/mathwz.011" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mathwz.011" height="30" width="40" /></a>
-</p>
+### 🔹 Software Engineering
+- UML
+- Git & GitHub
+- Programming Logic
+- Version Control
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> </p>
+### 🔹 Web Fundamentals
+- HTML
+- CSS
+
+### 🔹 Tools
+- Git
+- GitHub
+- Microsoft Office
+
+---
+
+## 🎯 Career Objective
+
+I am seeking an **internship opportunity** where I can apply my knowledge in **backend development and data**, contribute to real-world projects, and continuously improve my technical, analytical, and problem-solving skills.
+
+---
+
+## 📈 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=dark)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=dark)
+
+---
+
+## 🚀 Currently Improving
+- Backend architecture and API development
+- SQL optimization and data modeling
+- Software development best practices
+- Git and GitHub workflows
+
+---
+
+## 📫 Contact
+- GitHub: https://github.com/SEU_USUARIO  
+- LinkedIn: https://linkedin.com/in/SEU_LINK
+
