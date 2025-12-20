@@ -48,9 +48,9 @@ I am seeking an **internship opportunity** where I can apply my knowledge in **b
 
 ## 📈 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MatheusCostta07&show_icons=true&theme=dark)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=dark)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusCostta07&layout=compact&theme=dark)
 
 ---
 
@@ -63,6 +63,6 @@ I am seeking an **internship opportunity** where I can apply my knowledge in **b
 ---
 
 ## 📫 Contact
-- GitHub: https://github.com/SEU_USUARIO  
-- LinkedIn: https://linkedin.com/in/SEU_LINK
+- GitHub: https://github.com/MatheusCostta07  
+- LinkedIn: https://linkedin.com/in/matheus-costa-3514b1334
 
