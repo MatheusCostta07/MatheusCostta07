@@ -197,15 +197,6 @@ I'm motivated by continuous learning and interested in using technology and data
 
 ---
 
-# 📈 GitHub Statistics
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MatheusCostta07&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusCostta07&layout=compact&theme=dark"/>
-</p>
-
----
-
 # 📫 Let's Connect
 
 <p align="left">
